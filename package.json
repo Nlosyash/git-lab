@@ -1,0 +1,20 @@
+{
+  "name": "git-lab",
+  "version": "1.0.0",
+  "description": "Git laboratory work",
+  "homepage": "https://github.com/Nlosyash/git-lab#readme",
+  "bugs": {
+    "url": "https://github.com/Nlosyash/git-lab/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nlosyash/git-lab.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
